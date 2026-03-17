@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Feedback | Health Awareness</title>
+
+<style>
+
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Segoe UI", sans-serif;
+}
+
+body{
+background:#0b0f1a;
+color:white;
+line-height:1.6;
+}
+
+/* HEADER */
+header{
+text-align:center;
+padding:60px 20px;
+}
+
+header h1{
+font-size:45px;
+color:#4fd1c5;
+letter-spacing:4px;
+}
+
+header p{
+margin-top:10px;
+color:#a8b8ff;
+font-size:18px;
+}
+
+/* FEEDBACK SECTION */
+.feedback-section{
+text-align:center;
+padding:60px 20px;
+}
+
+.feedback-section h2{
+color:#4fd1c5;
+margin-bottom:25px;
+}
+
+.feedback-form{
+max-width:420px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+/* INPUTS */
+.feedback-form input,
+.feedback-form textarea{
+padding:12px;
+border:none;
+border-radius:8px;
+background:rgba(255,255,255,0.08);
+color:white;
+outline:none;
+font-size:15px;
+}
+
+/* BUTTON */
+.feedback-form button{
+padding:12px;
+border:none;
+border-radius:8px;
+background:#4fd1c5;
+color:#0b0f1a;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+.feedback-form button:hover{
+background:#38bdf8;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:25px;
+margin-top:60px;
+color:#8899ff;
+font-size:14px;
+border-top:1px solid rgba(255,255,255,0.05);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>HEALTH AWARENESS</h1>
+<p>Help us improve our website by sharing your feedback</p>
+</header>
+
+<main>
+
+<section class="feedback-section">
+
+<h2>Send Your Feedback</h2>
+
+<form class="feedback-form">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea rows="6" placeholder="Write your feedback here..." required></textarea>
+
+<button type="submit">Submit Feedback</button>
+
+</form>
+<a href="index.html" class="back">← Back to Health DNA</a>
+
+</section>
+
+</main>
+
+<footer>
+<p><strong>Health Department</strong></p>
+<p>Health Awareness Project © 2026</p>
+</footer>
+
+</body>
+</html>

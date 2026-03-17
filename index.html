@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Health Awareness | Types of Diseases</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="site-header">
+    <h1>HEALTH AWARENESS</h1>
+    <p class="subtitle">Understanding Diseases at the Core , for the Cure</p>
+</header>
+
+<section class="search-section">
+
+<input type="text" id="searchInput" placeholder="Search diseases...">
+
+<button onclick="searchDisease()">Search</button>
+
+</section>
+
+<main>
+
+<section class="dna">
+
+<div class="dna-line"></div>
+
+<a href="diabetes.html" class="node left">
+    <h3>Diabetes</h3>
+    <span>High blood sugar</span>
+</a>
+
+<a href="heart.html" class="node right">
+    <h3>Heart Disease</h3>
+    <span>Cardiac disorders</span>
+</a>
+
+<a href="asthma.html" class="node left">
+    <h3>Asthma</h3>
+    <span>Breathing issues</span>
+</a>
+
+<a href="cancer.html" class="node right">
+    <h3>Cancer</h3>
+    <span>Uncontrolled cell growth</span>
+</a>
+
+<a href="migraine.html" class="node left">
+   <h3>Migraine Disorder</h3>
+   <span>Severe headache & neurological issues</span>
+</a>
+
+<a href="blood-pressure.html" class="node right">
+   <h3>Blood Pressure</h3>
+   <span>High or low pressure in blood vessels</span>
+</a>
+
+</section>
+
+<section class="ambulance-section">
+
+<h2>🚑 Emergency Ambulance Numbers</h2>
+
+<ul>
+<li>National Ambulance Service : <a href="tel:108">108</a></li>
+<li>Emergency Medical Service : <a href="tel:102">102</a></li>
+<li>National Emergency Helpline : <a href="tel:112">112</a></li>
+<li>Private Ambulance Service : <a href="tel:1298">1298</a></li>
+</ul>
+
+</section>
+
+<div class="feedback-button">
+
+<a href="feedback.html">Give Feedback</a>
+
+</div>
+<footer class="site-footer">
+    
+<p><strong>Health Department</strong></p>
+<p>Health Awareness Project © 2026</p>
+
+</footer>
+
+
+<script>
+
+function searchDisease(){
+
+let input = document.getElementById("searchInput").value.toLowerCase();
+
+let nodes = document.querySelectorAll(".node");
+
+nodes.forEach(function(node){
+
+let text = node.innerText.toLowerCase();
+
+if(text.includes(input)){
+node.style.display="block";
+}
+else{
+node.style.display="none";
+}
+
+});
+
+}
+
+</script>
+
+</body>
+</html>
